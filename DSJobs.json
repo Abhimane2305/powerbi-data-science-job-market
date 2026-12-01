@@ -1,0 +1,40 @@
+{
+  "name": "DSJobsSoft",
+  "dataColors": ["#1D9E75", "#EF9F27", "#888780", "#378ADD", "#9FE1CB", "#D85A30"],
+  "background": "#FFFFFF",
+  "foreground": "#2C2C2A",
+  "tableAccent": "#1D9E75",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#2C2C2A" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 11, "color": "#5F5E5A" },
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#2C2C2A" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#2C2C2A" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F8F8F6" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "border": [{ "show": true, "color": { "solid": { "color": "#D3D1C7" } }, "radius": 8 }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "title": [{ "show": true, "fontFamily": "Segoe UI Semibold", "fontSize": 13, "fontColor": { "solid": { "color": "#2C2C2A" } } }],
+        "categoryAxis": [{ "showAxisTitle": false, "gridlineShow": false }],
+        "valueAxis": [{ "showAxisTitle": false, "gridlineShow": false }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "total": [{ "show": false }]
+      }
+    }
+  }
+}
