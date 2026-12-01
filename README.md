@@ -10,9 +10,9 @@ Built as if for an HR consulting client that needs to advise companies on hiring
 
 | Overview | Salary Analysis |
 |---|---|
-| ![Overview](screenshots/overview.png) | ![Salary](screenshots/salary.png) |
+| ![Overview](overview.png) | ![Salary](salary.png) |
 
-![Insights](screenshots/insights.png)
+![Insights](insights.png)
 
 ## Key insights
 
@@ -108,4 +108,4 @@ DS_Jobs_Project/
 
 ## Author
 
-**[Your Name]**  |  [LinkedIn](https://www.linkedin.com/in/your-profile)  |  [Email](mailto:your@email.com)
+Abhishek Balaji Mane |  www.linkedin.com/in/abhimane2307  |  abhimane2307@gmail.com
